@@ -1,0 +1,71 @@
+:root {
+  /* Colors */
+  --color-chip-gray-50: #F7F7F7;
+  --color-chip-red-500: #FF3C3C;
+  --color-chip-gray-500: #B3B3B3;
+  --color-chip-gray-700: #666666;
+  --color-dimmed-light-10: rgba(255, 255, 255, 1); /* Assuming white for now based on context */
+  --color-shadow-10: rgba(0, 0, 0, 0.1);
+  --color-black: #000000;
+  --color-white: #FFFFFF;
+  --color-text-primary: #000000;
+  
+  /* Fonts */
+  --font-family: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+
+  /* Typography Presets */
+  /* subtitle1: SemiBold(600), size: 16, lineHeight: 22, letterSpacing: -2% (approx -0.32px) */
+  --font-subtitle1-size: 16px;
+  --font-subtitle1-weight: 600;
+  --font-subtitle1-line-height: 22px;
+  --font-subtitle1-letter-spacing: -0.02em;
+
+  /* subtitle3: SemiBold(600), size: 13, lineHeight: 18, letterSpacing: -2% */
+  --font-subtitle3-size: 13px;
+  --font-subtitle3-weight: 600;
+  --font-subtitle3-line-height: 18px;
+  --font-subtitle3-letter-spacing: -0.02em;
+
+  /* body2: Regular(400), size: 14 */
+  --font-body2-size: 14px;
+  --font-body2-weight: 400;
+  --font-body2-line-height: 20px;
+  --font-body2-letter-spacing: 0;
+
+  /* label/xs_r: Regular(400), size: 11 */
+  --font-label-xs-r-size: 11px;
+  --font-label-xs-r-weight: 400;
+  --font-label-xs-r-line-height: 11px;
+  --font-label-xs-r-letter-spacing: 0;
+  
+  /* etc01: Light(300), size: 24 */
+  --font-etc01-size: 24px;
+  --font-etc01-weight: 300;
+  --font-etc01-line-height: 34px;
+  --font-etc01-letter-spacing: -0.5px; /* -3? Assuming -3% or -3px? -3 seems large for px, probably tracking */
+}
+
+/* Reset & Base */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+  background-color: var(--color-chip-gray-50);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+ul, ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
